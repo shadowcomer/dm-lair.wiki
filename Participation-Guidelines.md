@@ -1,6 +1,8 @@
 # Intro
 In this page we describe the general rules for participating in the development of the dm-lair tool. Please help us work in an organized manner; no one needs a headache from a fun project.
 
+This repository follow the Contributor Covenant Code of Conduct. Please refer to CODE_OF_CONDUCT.md in the root folder of this repository.
+
 ##  Steps
 1. Create an issue. Open a discussion with us and let's improve on the idea, find a fix, find out if it's a good time investment...
 2. Fork us! Our internal development flow is different from the one the community uses. Create your own fork to work on the issue.
@@ -9,7 +11,7 @@ In this page we describe the general rules for participating in the development 
 
 ## Issue Requirements
 Issues are the main communication channel. It's important that they follow some very simple rules:
-- Keep it civil. I don't think I need to go through the whole 'no sexism, no racism, be respectful...' list.
+- Keep it civil. I don't think I need to go through the whole 'no sexism, no racism, be respectful...' list. Remember, there's a Code of Conduct.
 - Be concise. We can't communicate if we don't understand each other.
 - Be informative. If there's any error or bug, give us any information you may deem necessary beforehand. If we need anything else, we'll ask, but please be proactive.
 - Remember: we're discussing ideas, not people. This is part of being civil, but it's important enough to have its own mention.
