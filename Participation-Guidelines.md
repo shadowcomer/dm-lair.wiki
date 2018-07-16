@@ -7,6 +7,16 @@ In this page we describe the general rules for participating in the development 
 3. Create a pull request. When you believe you're done with the issue, create a pull request so we can review it together and improve on it! This is the moment to add any new commits to the request fixing anything that may have gone unnoticed, or making improvements.
 4. Be satisfied. You're awesome. Thank you!
 
+## Issue Requirements
+Issues are the main communication channel. It's important that they follow some very simple rules:
+- Keep it civil. I don't think I need to go through the whole 'no sexism, no racism, be respectful...' list.
+- Be concise. We can't communicate if we don't understand each other.
+- Be informative. If there's any error or bug, give us any information you may deem necessary beforehand. If we need anything else, we'll ask, but please be proactive.
+- Remember: we're discussing ideas, not people. This is part of being civil, but it's important enough to have its own mention.
+
+## Pull Request Requirements
+Pull requests define the work that is going to be done, or was already done. Properly define it! Not only does it help us, it also helps you.
+
 ## Code Requirements
 Any pull request must satisfy the following:
 - It must have clean, concise code, with correct spelling.
